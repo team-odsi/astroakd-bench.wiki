@@ -1,0 +1,15 @@
+{
+  "managed_pages": [
+    "AstroAKD-ADS-and-MCP.md",
+    "AstroAKD-Changelog.md",
+    "AstroAKD-Create-Queries.md",
+    "AstroAKD-Documentation-Build.md",
+    "AstroAKD-Evaluation-and-Plots.md",
+    "AstroAKD-Getting-Started.md",
+    "AstroAKD-Python-API.md",
+    "AstroAKD-README.md",
+    "AstroAKD-References-and-Review.md",
+    "Home.md",
+    "_Sidebar.md"
+  ]
+}
