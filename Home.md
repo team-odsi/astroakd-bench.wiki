@@ -8,6 +8,14 @@ Start with [Getting started](AstroAKD-Getting-Started), including full installat
 
 
 
+## Example benchmark results
+
+The [published `astroakd_100_v2` example](AstroAKD-Example-Results) contains all 100 questions, 92 independently retrieved reference-answer sets, per-question A/B/C classifications, and the generated figures below.
+
+![Strict archive-reference agreement of the three agents for 92 evaluable questions](https://raw.githubusercontent.com/NASA-IMPACT/astroakd-bench/main/docs/_static/examples/match_rate.png)
+
+The percentages measure **automatic agreement with saved archive evidence**, not independently verified scientific accuracy. Eight literature tasks remain outside the scoring denominator.
+
 ## What the results mean
 
 **Archive observations are unreviewed evidence, not automatically verified scientific answers.** A/B/C completion and tool-use plots measure agent behavior; independently reviewed gold references are required to report scientific accuracy.
@@ -23,6 +31,7 @@ Frozen prompts: `instructions/astroakd/AstroAKD_Instruction.md` (arm B) and `ins
 - [Ads And Mcp](AstroAKD-ADS-and-MCP)
 - [References And Review](AstroAKD-References-and-Review)
 - [Evaluation And Plots](AstroAKD-Evaluation-and-Plots)
+- [Example Results](AstroAKD-Example-Results)
 - [Python Api](AstroAKD-Python-API)
 - [Documentation Build](AstroAKD-Documentation-Build)
 - [Readme](AstroAKD-README)
